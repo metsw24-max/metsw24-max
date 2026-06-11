@@ -3,12 +3,14 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,50:312e81,100:6366f1&text=metsw24&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=40&desc=Application%20Security%20%7C%20Exploit%20Researcher%20%7C%20OSS%20Maintainer&descAlignY=60"/>
 
 # 🛡️ metsw24
-### Application Security Engineer • Exploit Researcher • OSS Maintainer
+### Application Security Engineer @ DigiScrypt • Exploit Researcher • OSS Maintainer
+#### 🧩 Team CODEOPS47
 
 <p align="center">
 <a href="https://github.com/metsw24-max">
 <img src="https://img.shields.io/badge/🔗%20Profile-View%20Work-6366f1?style=for-the-badge" />
 </a>
+<img src="https://img.shields.io/badge/👥%20Team-CODEOPS47-312e81?style=for-the-badge" />
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=6366F1&center=true&vCenter=true&width=900&lines=Application+Security+Engineer;Exploit+Researcher;Fuzzing+Enthusiast;Protocol+Analyst;Shipping+Hardened+Software" />
@@ -24,6 +26,8 @@
 # 👋 About Me
 
 I break things on purpose so they hold up in production. My focus is finding exploitable weaknesses in real-world codebases, proving impact with working reproductions, and turning findings into durable fixes that maintainers can trust.
+
+Proud member of **Team CODEOPS47**.
 
 ### Core Focus
 * 🎯 Offensive Security Research
@@ -57,7 +61,7 @@ Defense-in-Depth
 
 ### Languages
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,rust,python,go,bash" />
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,java,python,go,bash" />
 </p>
 
 ### Platforms & Tools
@@ -131,6 +135,8 @@ Leave a test behind.
 
 ## 💭 Engineering Principle
 ### "If you can't reproduce it, you can't fix it."
+
+#### 🧩 Proudly part of Team CODEOPS47
 
 ⭐ Thanks for stopping by.
 
